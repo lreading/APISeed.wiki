@@ -1,3 +1,16 @@
-The DataLayer uses Dapper Dot Net and follows the repository pattern, along with some nifty extensions by bbraithwaite found here: https://github.com/bbraithwaite/RepoWrapper
+The DataLayer uses Dapper dot Net as an ORM with objects provided by the [BusinessLayer](https://github.com/lreading/APISeed/wiki/Business-Layer).
 
+#Configuration
+// TODO
+
+____
+#Database and Application Code Synchronization
+// TODO
+
+____
+#Repository Pattern
+// TODO
+
+____
+#Adding A New Repository
 // TODO

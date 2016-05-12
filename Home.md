@@ -1,4 +1,4 @@
-#APISeed Project
+#What is APISeed Project
 
 The APISeed project attempts to serve as a starting point for new API projects.  The key features include:
  - Database/Application code synchronization
@@ -12,11 +12,13 @@ The APISeed project attempts to serve as a starting point for new API projects. 
  - MVC / WebAPI authentication (token & cookie)
  - Logging (log4net and ELMAH)
 
-The APISeed project will have the following components:
+____
+The APISeed project will have the following projects:
  - [DataLayer](https://github.com/lreading/APISeed/wiki/DataLayer)
  - [Domain](https://github.com/lreading/APISeed/wiki/Domain)
  - [Web](https://github.com/lreading/APISeed/wiki/Web)
  - [Tests](https://github.com/lreading/APISeed/wiki/Tests)
+ - [Business Layer]()
 
 The following packages/tools are used:
  - [FluentAssertions](http://www.fluentassertions.com/)

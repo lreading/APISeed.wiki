@@ -1,4 +1,4 @@
-The DataLayer uses Dapper dot Net as an ORM with objects provided by the [BusinessLayer](https://github.com/lreading/APISeed/wiki/Business-Layer).
+The DataLayer uses Dapper dot Net as an ORM with objects provided by the [Domain Project](https://github.com/lreading/APISeed/wiki/Domain).
 
 #Configuration
 // TODO

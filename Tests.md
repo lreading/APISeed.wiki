@@ -1,0 +1,1 @@
+While the project is a unit test project, these are more integration tests.  They do, however, provide a quick way of ensuring that your dapper queries are running as expected, and also help test the schema methods.

@@ -10,6 +10,7 @@ The APISeed project attempts to serve as a starting point for new API projects. 
  - Error Pages
  - Async account emailing functionality
  - MVC / WebAPI authentication (token & cookie)
+ - Logging (log4net and ELMAH)
 
 The APISeed project will have the following components:
  - [DataLayer](https://github.com/lreading/APISeed/wiki/DataLayer)

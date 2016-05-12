@@ -1,6 +1,6 @@
 #APISeed Project
 
-The APISeed project attempts to serve as a starting point for new API projects.  The key features are:
+The APISeed project attempts to serve as a starting point for new API projects.  The key features include:
  - Database/Application code synchronization
  - Separation of responsibilities
  - Repository pattern for Data Layer using Dapper dot Net

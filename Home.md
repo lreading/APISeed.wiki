@@ -1,16 +1,15 @@
 #What is APISeed Project
 
 The APISeed project attempts to serve as a starting point for new API projects.  I'm using all of my favorite technologies that I rarely ship an app without.  The key features include:
- - Database/Application code synchronization
+ - [Database/Application code synchronization](https://github.com/lreading/APISeed/wiki/DataLayer)
  - Separation of responsibilities
- - Repository pattern for Data Layer using Dapper dot Net
+ - [Repository pattern for Data Layer using Dapper dot Net](https://github.com/lreading/APISeed/wiki/DataLayer)
  - Identity Framework Integration
- - Logging
  - Role based authorization
  - Error Pages
  - Async account emailing functionality
  - MVC / WebAPI authentication (token & cookie)
- - Logging (log4net and ELMAH)
+ - [Logging (log4net and ELMAH)](https://github.com/lreading/APISeed/wiki/Logging)
 
 ____
 #Configuration / Use

@@ -6,6 +6,10 @@ The APISeed project attempts to serve as a starting point for new API projects. 
  - Repository pattern for Data Layer using Dapper dot Net
  - Identity Framework Integration
  - Logging
+ - Role based authorization
+ - Error Pages
+ - Async account emailing functionality
+ - MVC / WebAPI authentication (token & cookie)
 
 The APISeed project will have the following components:
  - [DataLayer](https://github.com/lreading/APISeed/wiki/DataLayer)
